@@ -1,0 +1,17 @@
+C:\Users\spw1\OneDrive\Documents\Code\Antigravity Repository\antigravity\tools\webapp\server.py:949: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("startup")
+C:\Users\spw1\OneDrive\Documents\Code\Antigravity Repository\antigravity\tools\webapp\server.py:981: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("shutdown")
+ERROR:    [Errno 10048] error while attempting to bind on address ('127.0.0.1', 8000): only one usage of each socket address (protocol/network address/port) is normally permitted
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x000001F3E0484C10>

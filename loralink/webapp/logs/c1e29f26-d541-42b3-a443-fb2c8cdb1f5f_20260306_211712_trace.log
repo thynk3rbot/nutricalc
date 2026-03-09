@@ -1,0 +1,61 @@
+[39] Master: {"t":"T","u":28,"h":0,"b":0,"r":0,"l_avg":0,
+[39] LoRa: {"t":"T","u":28,"h":0,"b":0,"r":0,"l_avg":0,
+[22] BLE: MASTER BLINK 15
+[22] BLE: MASTER BLINK 15
+[22] Slave: MASTER BLINK 15
+[17] BLE: SETIP 172.16.0.26
+[17] BLE: SETIP 172.16.0.26
+[1918] Master: {"t":"T","u":31,"h":0,"b":0,"r":0,"l_avg":0,
+[1918] LoRa: {"t":"T","u":31,"h":0,"b":0,"r":0,"l_avg":0,
+[25] Master: MASTER 0
+[25] LoRa: MASTER 0
+[14] BLE: SETIP 172.16.0.26
+[14] BLE: SETIP 172.16.0.26
+[13] BLE: MASTER BLINK 15
+[13] BLE: MASTER BLINK 15
+[14] Slave: MASTER BLINK 15
+[24] Master: MASTER 0
+[24] LoRa: MASTER 0
+[14] BLE: SETIP 172.16.0.26
+[14] BLE: SETIP 172.16.0.26
+[442] Master: {"t":"T","u":478,"h":0,"b":0,"r":0,"l_avg":0
+[443] LoRa: {"t":"T","u":478,"h":0,"b":0,"r":0,"l_avg":0
+[22] Master: MASTER 0
+[22] LoRa: MASTER 0
+[4428] Master: {"t":"T","u":24,"h":0,"b":0,"r":0,"l_avg":0,
+[4428] LoRa: {"t":"T","u":24,"h":0,"b":0,"r":0,"l_avg":0,
+[8328] Master: {"t":"T","u":3924,"h":0,"b":0,"r":0,"l_avg":
+[8328] LoRa: {"t":"T","u":3924,"h":0,"b":0,"r":0,"l_avg":
+[12249] WiFi: CONFIG SET MQTT_SRV 172.16.0.25
+[12250] WiFi: CONFIG SET MQTT_USR admin
+[12251] WiFi: CONFIG SET MQTT_PWD EMQMyxlpyx99!
+[21] Master: MASTER 0
+[21] LoRa: MASTER 0
+[32] Master: {"t":"T","u":20,"h":0,"b":0,"r":0,"l_avg":0,
+[32] LoRa: {"t":"T","u":20,"h":0,"b":0,"r":0,"l_avg":0,
+[16] WiFi: CONFIG SET MQTT_USR admin
+[17] WiFi: CONFIG SET MQTT_PWD EMQMyxlpyx99!
+[18] WiFi: REBOOT
+[18] Slave: REBOOT
+[6223] Master: {"t":"T","u":26,"h":0,"b":0,"r":0,"l_avg":0,
+[6223] LoRa: {"t":"T","u":26,"h":0,"b":0,"r":0,"l_avg":0,
+[6230] Internal: PING
+[6230] Slave: PING
+[6250] Master: {"t":"T","u":23,"h":0,"b":0,"r":0,"l_avg":0,
+[6250] LoRa: {"t":"T","u":23,"h":0,"b":0,"r":0,"l_avg":0,
+[6461] Internal: PING
+[6461] Slave: PING
+[6489] Master: {"t":"T","u":33,"h":0,"b":0,"r":0,"l_avg":0,
+[6489] LoRa: {"t":"T","u":33,"h":0,"b":0,"r":0,"l_avg":0,
+[6559] WiFi: ALL STATUS
+[6559] Slave: ALL STATUS
+[8555] WiFi: ALL STATUS
+[8555] Slave: ALL STATUS
+[8585] Master: {"t":"T","u":27,"h":0,"b":0,"r":0,"l_avg":0,
+[8585] LoRa: {"t":"T","u":27,"h":0,"b":0,"r":0,"l_avg":0,
+[19551] Master: {"t":"T","u":7826,"h":0,"b":0,"r":0,"l_avg":
+[19551] LoRa: {"t":"T","u":7826,"h":0,"b":0,"r":0,"l_avg":
+[23451] Master: {"t":"T","u":11726,"h":0,"b":0,"r":0,"l_avg"
+[23451] LoRa: {"t":"T","u":11726,"h":0,"b":0,"r":0,"l_avg"
+[27351] Master: {"t":"T","u":15626,"h":0,"b":0,"r":0,"l_avg"
+[27351] LoRa: {"t":"T","u":15626,"h":0,"b":0,"r":0,"l_avg"

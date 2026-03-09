@@ -1,0 +1,24 @@
+LoRaLink PC Control Webapp
+  Peer A     : HT-LoRa
+  Peer B     : Slave
+  Device IP  : 172.16.0.27
+  BLE        : enabled (background scan)
+  Serving at : http://localhost:8000
+
+[settings] Transport strategy: http_first
+[server] Listening at http://localhost:8000
+[SerialHub] Started discovery & monitor
+[BLE] Scanning for ['HT-LoRa', 'Slave'] (10s)…
+[SerialHub] New port detected: COM3
+[SerialHub] New port detected: COM11
+[SerialHub] New port detected: COM5
+[SerialHub] New port detected: COM1
+[SerialHub] New port detected: COM10
+[SerialHub] New port detected: COM6
+[SerialHub] New port detected: COM4
+[SerialHub] Error opening COM3: could not open port 'COM3': PermissionError(13, 'Access is denied.', None, 5)
+[SerialHub] Error opening COM11: could not open port 'COM11': PermissionError(13, 'Access is denied.', None, 5)
+[SerialHub] Error opening COM5: could not open port 'COM5': PermissionError(13, 'Access is denied.', None, 5)
+[SerialHub] Error opening COM1: could not open port 'COM1': PermissionError(13, 'Access is denied.', None, 5)
+[SerialHub] Error opening COM10: could not open port 'COM10': PermissionError(13, 'Access is denied.', None, 5)
+[SerialHub] Error opening COM4: could not open port 'COM4': PermissionError(13, 'Access is denied.', None, 5)
