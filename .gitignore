@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+.env
+.env.local
+
+# Database
+*.db
+*.sqlite3
+nutricalc.db
+
+# Config (keep templates, ignore instances)
+mqtt_config.json
+price_config.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Cache
+.cache/
+*.tmp
